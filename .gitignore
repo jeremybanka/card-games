@@ -11,3 +11,4 @@ coverage/
 *.log
 .varmint/**/analysis.json
 .varmint/**/assessment.md
+.vitest/

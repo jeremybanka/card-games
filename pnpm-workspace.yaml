@@ -11,13 +11,25 @@ minimumReleaseAgeExclude:
   - atom.io
   - lasertag
   - varmint
+  - vite-plus
+  - "@voidzero-dev/*"
+  - oxlint
+  - "@oxlint/*"
+  - tsrs
+  - "@tsrs/*"
+  - oxfmt
+  - "@oxfmt/*"
+  - vitest
+  - "@vitest/*"
 verifyDepsBeforeRun: error
 
 peerDependencyRules:
-  allowAny:
-    - vite
-    - vitest
   allowedVersions:
     typescript: ^5.0.0 || ^6.0.0 || ^7.0.0
-    vite: "*"
-    vitest: "*"
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
+  vitest: 5.1.2
+  vite-plus: 1.11.0
+overrides:
+  vite@*: "catalog:"
+  vitest@*: "catalog:"

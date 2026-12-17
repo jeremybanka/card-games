@@ -3,16 +3,16 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"build": "tsc --noEmit && vite build",
+		"build": "tsc --noEmit && vp build",
 		"check": "pnpm check:agents && vp check --no-fmt && tsc --noEmit && eslint . && lasertag check",
 		"check:agents": "agents validate",
 		"dev": "node scripts/dev-instance.node.ts",
 		"dev:server": "node --env-file-if-exists=.env --watch-path=server --watch-path=src/game --watch-path=src/ai server/main.node.ts",
-		"dev:vite": "vite",
+		"dev:vite": "vp dev",
 		"fmt": "dprint fmt",
 		"fmt:check": "dprint check",
 		"lint": "vp lint && eslint . && lasertag check",
-		"preview": "vite preview",
+		"preview": "vp preview",
 		"record:ai-game": "node --env-file-if-exists=.env scripts/record-ai-game.node.ts",
 		"record:oh-hell-ai-game": "node --env-file-if-exists=.env scripts/record-oh-hell-ai-game.node.ts",
 		"spellcheck": "cspell .",
@@ -58,9 +58,9 @@
 		"jiti": "2.7.0",
 		"lasertag": "0.6.7",
 		"typescript": "7.0.2",
-		"vite": "8.1.4",
-		"vite-plus": "0.2.5",
-		"vitest": "npm:@voidzero-dev/vite-plus-test@0.1.24"
+		"vite": "catalog:",
+		"vite-plus": "catalog:",
+		"vitest": "catalog:"
 	},
 	"engines": {
 		"node": "26.5.0",
