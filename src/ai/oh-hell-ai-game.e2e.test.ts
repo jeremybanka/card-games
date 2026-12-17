@@ -17,7 +17,7 @@ import type { UserServerConfig } from "atom.io/realtime-server"
 import { realtime, realtimeStateProvider } from "atom.io/realtime-server"
 import { Server, type Socket } from "socket.io"
 import { Squirrel, type CacheMode } from "varmint"
-import { afterAll, beforeAll, describe, expect, it } from "vitest"
+import { afterAll, beforeAll, describe, expect, it } from "vite-plus/test"
 
 import { parsePlayCardPayload } from "../game/game-actions.ts"
 import {

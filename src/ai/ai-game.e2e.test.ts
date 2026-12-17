@@ -19,7 +19,7 @@ import { Server } from "socket.io"
 import type { Socket } from "socket.io"
 import type { CacheMode } from "varmint"
 import { Squirrel } from "varmint"
-import { afterAll, beforeAll, describe, expect, it } from "vitest"
+import { afterAll, beforeAll, describe, expect, it } from "vite-plus/test"
 
 import { createAiPlayer, type AiPlayerRuntime } from "./ai-player.node.ts"
 import {

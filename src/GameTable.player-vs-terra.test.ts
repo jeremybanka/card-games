@@ -23,7 +23,7 @@ import { createElement, type FunctionComponent, type ReactNode } from "react"
 import { Server, type Socket as ServerSocket } from "socket.io"
 import { io } from "socket.io-client"
 import { Squirrel } from "varmint"
-import { afterAll, beforeAll, describe, expect, it, vi } from "vitest"
+import { afterAll, beforeAll, describe, expect, it, vi } from "vite-plus/test"
 
 import { createAiPlayer, type AiPlayerRuntime } from "./ai/ai-player.node.ts"
 import { wrapAiGeneratorWithVarmint } from "./ai/ai-generator.node.ts"

@@ -2,7 +2,7 @@
 
 import { cleanup, render, screen, within } from "@testing-library/react"
 import { createElement, type FunctionComponent } from "react"
-import { afterEach, describe, expect, it, vi } from "vitest"
+import { afterEach, describe, expect, it, vi } from "vite-plus/test"
 
 import { ScorecardLockup } from "./ScorecardLockup.tsx"
 

@@ -2,7 +2,7 @@
 
 import { cleanup, render, screen } from "@testing-library/react"
 import { createElement, type FunctionComponent } from "react"
-import { afterEach, describe, expect, it, vi } from "vitest"
+import { afterEach, describe, expect, it, vi } from "vite-plus/test"
 
 import type { PublicPlayerView } from "./game/game-types.ts"
 import { playerInitials } from "./player-avatar.ts"

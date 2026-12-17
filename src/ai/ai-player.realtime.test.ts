@@ -6,7 +6,7 @@ import { multiClient } from "atom.io/realtime-testing"
 import { RealtimeContext, usePullAtom } from "atom.io/realtime-react"
 import { createElement, type Context, useContext, useEffect } from "react"
 import type { Socket } from "socket.io-client"
-import { describe, expect, it } from "vitest"
+import { describe, expect, it } from "vite-plus/test"
 
 import { parsePlayCardPayload } from "../game/game-actions.ts"
 import {

@@ -8,5 +8,5 @@ documents:
     description: Zero-runtime structural CSS for JSX with CSS Modules.
   - path: ./node_modules/varmint/AGENTS.md
     description: Filesystem-backed fixtures for deterministic tests of external asynchronous work.
-  - path: ./node_modules/vite-plus/AGENTS.md
+  - path: ./node_modules/vite-plus/AGENTS.template.md
     description: The unified toolchain for the web.

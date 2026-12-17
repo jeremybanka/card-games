@@ -2,7 +2,7 @@
 
 import { screen } from "@testing-library/react"
 import { createElement, render } from "preact"
-import { beforeEach, describe, expect, it } from "vitest"
+import { beforeEach, describe, expect, it } from "vite-plus/test"
 
 import { DeckRemainder } from "./DeckRemainder.tsx"
 import type { CardId } from "./game/game-types.ts"
